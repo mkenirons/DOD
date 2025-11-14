@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Profile</title>
+  </head>
+  <body>
+    <h1>You are logged in</h1>
+    <p><strong>Name:</strong> <%= user.displayName %></p>
+    <% if (user.emails && user.emails.length) { %>
+      <p><strong>Email:</strong> <%= user.emails[0].value %></p>
+    <% } %>
+    <p><a href="/logout">Logout</a></p>
+  </body>
+</html>

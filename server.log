@@ -1,0 +1,8 @@
+
+> google-oauth-demo@1.0.0 start
+> node index.js
+
+Google Client ID: 280554722112-508lipa6f81ef5oe5lfeetpd3bbumgre.apps.googleusercontent.com
+Callback URL: https://fuzzy-dollop-4q7xj4-3000.app.github.dev/auth/google/callback
+App listening on http://localhost:3000
+GET / - user: not authenticated
